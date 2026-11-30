@@ -1,0 +1,4 @@
+target/
+/plugins/*
+!/plugins/.gitkeep
+.idea/

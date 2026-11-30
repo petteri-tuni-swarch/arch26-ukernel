@@ -1,0 +1,87 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    max-width: 46rem;
+    margin: 2rem auto;
+    padding: 0 1rem;
+    font: 1rem/1.5 system-ui, sans-serif;
+    color: #1c2935;
+    background: #f7f9fb;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    border-bottom: 1px solid #b9c6d2;
+    padding-bottom: .75rem;
+}
+
+a {
+    color: #164c83;
+}
+
+[aria-current="page"], label, dt {
+    font-weight: 700;
+}
+
+form {
+    display: grid;
+    gap: .5rem;
+}
+
+textarea, select, button {
+    font: inherit;
+    padding: .5rem;
+    border-radius: .25rem;
+    border: 1px solid #61758a;
+}
+
+textarea {
+    width: 100%;
+    resize: vertical;
+}
+
+button {
+    justify-self: start;
+    background: #164c83;
+    color: white;
+}
+
+button:disabled {
+    background: #e3e9ef;
+    color: #4d5c6b;
+}
+
+#execution-error {
+    color: #8c1f1f;
+}
+
+#plugin-list {
+    list-style: none;
+    padding: 0;
+}
+
+#plugin-list li, pre {
+    border: 1px solid #b9c6d2;
+    border-radius: .25rem;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    background: white;
+    overflow-wrap: anywhere;
+}
+
+#plugin-list h2 {
+    margin-top: 0;
+}
+
+dd {
+    margin: 0 0 .5rem;
+}
+
+pre {
+    min-height: 3.5rem;
+    white-space: pre-wrap;
+}

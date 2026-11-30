@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Text processing | Plugin Demo</title>
+    <link rel="stylesheet" href="/style.css">
+    <script src="/app.js" defer></script>
+</head>
+<body>
+    <nav aria-label="Main navigation">
+        <a href="/" aria-current="page">Text processing</a>
+        <a href="/plugins.html">Installed plugins</a>
+    </nav>
+    <main>
+        <h1>Text processing</h1>
+        <form id="processor">
+            <label for="text">Input text</label>
+            <textarea id="text" rows="6"></textarea>
+            <label for="plugin">Plugin</label>
+            <select id="plugin" disabled><option value="">Loading plugins…</option></select>
+            <button id="execute" disabled>Execute</button>
+        </form>
+        <p id="plugin-status" role="status"></p>
+        <p id="execution-error" role="alert"></p>
+        <h2>Result</h2>
+        <pre id="result" aria-live="polite"></pre>
+    </main>
+</body>
+</html>
