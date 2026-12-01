@@ -2,3 +2,6 @@ target/
 /plugins/*
 !/plugins/.gitkeep
 .idea/
+tmp
+tmp/*
+nohup.out

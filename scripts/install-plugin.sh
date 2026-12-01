@@ -13,6 +13,8 @@ staged="$(mktemp -- "$plugin_dir/.install.XXXXXXXX.part")"
 trap 'rm -f -- "$staged"' EXIT
 
 cp -- "$1" "$staged"
+chgrp plugingrp "$staged"
+chmod 664 "$staged"
 mv -T -n -- "$staged" "$destination"
 if [[ -e "$staged" ]]; then
     echo "Plugin already exists: $destination" >&2
